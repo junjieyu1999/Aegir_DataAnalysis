@@ -1,0 +1,94 @@
+age_band,calendar_month,event,members
+10-12,1,Exit,1
+10-12,2,Exit,4
+10-12,3,Exit,1
+10-12,4,Exit,1
+10-12,5,Exit,1
+10-12,6,Exit,1
+10-12,7,Exit,2
+10-12,9,Exit,2
+10-12,10,Exit,3
+10-12,11,Exit,4
+10-12,12,Exit,1
+13-15,1,Exit,1
+13-15,2,Exit,6
+13-15,4,Exit,3
+13-15,5,Exit,3
+13-15,6,Exit,1
+13-15,7,Exit,2
+13-15,8,Exit,4
+13-15,9,Exit,2
+13-15,10,Exit,2
+13-15,11,Exit,1
+13-15,12,Exit,1
+16-18,1,Exit,6
+16-18,3,Exit,1
+16-18,4,Exit,5
+16-18,5,Exit,3
+16-18,7,Exit,6
+16-18,8,Exit,2
+16-18,9,Exit,1
+16-18,10,Exit,3
+16-18,12,Exit,1
+19+,4,Exit,3
+19+,6,Exit,2
+19+,7,Exit,1
+19+,8,Exit,3
+19+,9,Exit,1
+19+,12,Exit,1
+Under 10,6,Exit,1
+Under 10,7,Exit,3
+Unknown,1,Exit,3
+Unknown,2,Exit,1
+Unknown,3,Exit,1
+Unknown,4,Exit,1
+Unknown,5,Exit,1
+Unknown,7,Exit,2
+Unknown,10,Exit,3
+Unknown,11,Exit,3
+10-12,1,Join,4
+10-12,2,Join,1
+10-12,4,Join,3
+10-12,5,Join,5
+10-12,8,Join,4
+10-12,9,Join,2
+10-12,10,Join,1
+10-12,11,Join,4
+13-15,1,Join,3
+13-15,2,Join,3
+13-15,3,Join,1
+13-15,4,Join,4
+13-15,5,Join,1
+13-15,6,Join,2
+13-15,7,Join,2
+13-15,10,Join,4
+13-15,11,Join,2
+13-15,12,Join,3
+16-18,1,Join,2
+16-18,3,Join,2
+16-18,4,Join,3
+16-18,7,Join,5
+16-18,8,Join,1
+16-18,9,Join,6
+16-18,10,Join,5
+16-18,11,Join,3
+19+,2,Join,1
+19+,5,Join,1
+19+,8,Join,1
+19+,9,Join,1
+19+,10,Join,1
+Under 10,1,Join,1
+Under 10,2,Join,2
+Under 10,4,Join,2
+Under 10,5,Join,1
+Under 10,6,Join,1
+Under 10,9,Join,1
+Under 10,10,Join,1
+Under 10,11,Join,2
+Unknown,1,Join,2
+Unknown,2,Join,7
+Unknown,5,Join,1
+Unknown,7,Join,4
+Unknown,8,Join,1
+Unknown,9,Join,1
+Unknown,11,Join,2

@@ -1,0 +1,162 @@
+member_id,member_group,age_band,first_paid_month,last_paid_month,months_paid,status_sep26,exit_noted,family_size
+M001,Current,Under 10,2026-02-01,2026-09-01,8,Paying Sep-26,,1
+M002,Current,Under 10,2026-06-01,2026-09-01,4,Paying Sep-26,,1
+M003,Current,Under 10,2026-02-01,2026-09-01,8,Paying Sep-26,,1
+M004,Current,Under 10,2025-10-01,2026-09-01,12,Paying Sep-26,,1
+M005,Current,Under 10,2026-01-01,2026-09-01,9,Paying Sep-26,,2
+M006,Current,10-12,2025-11-01,2026-09-01,11,Paying Sep-26,,1
+M007,Current,10-12,2026-01-01,2026-09-01,9,Paying Sep-26,,1
+M008,Current,10-12,2026-04-01,2026-09-01,6,Paying Sep-26,,1
+M009,Current,10-12,2024-05-01,2026-09-01,28,Paying Sep-26,,1
+M010,Current,10-12,2025-10-01,2026-09-01,12,Paying Sep-26,,1
+M011,Current,13-15,2025-03-01,2026-09-01,19,Paying Sep-26,,2
+M012,Current,13-15,2026-01-01,2026-09-01,9,Paying Sep-26,,2
+M013,Current,13-15,2025-04-01,2026-09-01,18,Paying Sep-26,,1
+M014,Current,13-15,2023-02-01,2026-09-01,39,Paying Sep-26,,1
+M015,Current,13-15,2025-04-01,2026-09-01,18,Paying Sep-26,,2
+M016,Current,13-15,2025-11-01,2026-09-01,11,Paying Sep-26,,1
+M017,Current,13-15,2023-01-01,2026-09-01,42,Paying Sep-26,,1
+M018,Current,13-15,2023-12-01,2026-09-01,32,Paying Sep-26,,1
+M019,Current,16-18,2026-04-01,2026-09-01,6,Paying Sep-26,,1
+M020,Current,16-18,2024-01-01,2026-09-01,33,Paying Sep-26,,1
+M021,Current,16-18,2025-04-01,2026-09-01,18,Paying Sep-26,,1
+M022,Current,19+,2023-01-01,2026-09-01,45,Paying Sep-26,,1
+M023,Current,Unknown,2023-02-01,2026-09-01,39,Paying Sep-26,,1
+M024,Current,Under 10,,,0,Never paid,,1
+M025,Current,Under 10,,,0,Never paid,,1
+M026,Current,16-18,2023-08-01,2025-06-01,23,Stopped,,1
+M027,Current,Under 10,2026-05-01,2026-09-01,5,Paying Sep-26,,1
+M028,Current,10-12,2025-04-01,2026-09-01,16,Paying Sep-26,,1
+M029,Current,10-12,2026-05-01,2026-09-01,5,Paying Sep-26,,1
+M030,Current,10-12,2026-01-01,2026-09-01,9,Paying Sep-26,,1
+M031,Current,13-15,2026-06-01,2026-09-01,4,Paying Sep-26,,1
+M032,Current,13-15,2026-04-01,2026-09-01,6,Paying Sep-26,,1
+M033,Current,13-15,2025-12-01,2026-09-01,9,Paying Sep-26,,1
+M034,Current,13-15,2026-07-01,2026-09-01,3,Paying Sep-26,,1
+M035,Current,13-15,2025-02-01,2026-09-01,20,Paying Sep-26,,1
+M036,Current,16-18,2023-09-01,2026-09-01,37,Paying Sep-26,,1
+M037,Current,Unknown,2025-07-01,2026-09-01,15,Paying Sep-26,,1
+M038,Current,Unknown,2026-05-01,2026-09-01,5,Paying Sep-26,,1
+M039,Current,Under 10,2026-09-01,2026-09-01,1,Paying Sep-26,,1
+M040,Current,Unknown,2025-02-01,2026-09-01,9,Paying Sep-26,,1
+M041,Current,Unknown,2026-07-01,2026-09-01,3,Paying Sep-26,,1
+M042,Current,13-15,2023-01-01,2026-04-01,14,Stopped,,4
+M043,Current,13-15,2026-02-01,2026-04-01,3,Stopped,,1
+M044,Current,Under 10,,,0,Never paid,,1
+M045,Current,Under 10,,,0,Never paid,,1
+M046,Current,Under 10,2026-04-01,2026-06-01,3,Stopped,,2
+M047,Current,Under 10,2025-11-01,2026-06-01,8,Stopped,,1
+M048,Current,Under 10,2026-04-01,2026-06-01,3,Stopped,,2
+M049,Current,10-12,2026-05-01,2026-08-01,4,Stopped,,2
+M050,Current,10-12,2026-05-01,2026-08-01,4,Stopped,,2
+M051,Current,13-15,2024-04-01,2026-08-01,29,Stopped,,2
+M052,Current,13-15,2023-10-01,2026-05-01,32,Stopped,,1
+M053,Current,16-18,2023-03-01,2026-06-01,37,Stopped,,2
+M054,Current,16-18,2023-03-01,2026-04-01,22,Stopped,,2
+M055,Current,16-18,2023-01-01,2023-11-01,11,Stopped,,4
+M056,Current,16-18,2023-09-01,2026-07-01,34,Stopped,,1
+M057,Current,19+,2023-01-01,2026-08-01,12,Stopped,,4
+M058,Current,19+,2023-01-01,2023-11-01,11,Stopped,,4
+M059,Masters,Unknown,2025-02-01,2025-12-01,11,Stopped,,2
+M060,Masters,Unknown,,,0,Never paid,,1
+M061,Masters,Unknown,2025-07-01,2026-06-01,12,Stopped,,1
+M062,Masters,Unknown,,,0,Never paid,,1
+M063,Masters,Unknown,,,0,Never paid,,1
+M064,Masters,Unknown,2025-02-01,2025-09-01,5,Stopped,,1
+M065,Masters,Unknown,,,0,Never paid,,1
+M066,Masters,Unknown,2025-02-01,2025-09-01,8,Stopped,,1
+M067,Masters,Unknown,,,0,Never paid,,1
+M068,Masters,Unknown,,,0,Never paid,,1
+M069,Masters,Unknown,,,0,Never paid,,1
+M070,Masters,Unknown,,,0,Never paid,,
+M071,Masters,Unknown,2025-02-01,2026-01-01,12,Stopped,,
+M072,Masters,Unknown,2025-01-01,2025-06-01,6,Stopped,,1
+M073,Former,13-15,,,0,Never paid,Left,2
+M074,Former,16-18,,,0,Never paid,Left,2
+M075,Former,19+,,,0,Never paid,Left,3
+M076,Former,19+,,,0,Never paid,Left,1
+M077,Former,10-12,2023-01-01,2023-01-01,1,Stopped,Left,1
+M078,Former,13-15,2023-01-01,2023-03-01,3,Stopped,Left,1
+M079,Former,13-15,2023-01-01,2023-01-01,1,Stopped,Left,2
+M080,Former,13-15,2023-01-01,2023-01-01,1,Stopped,Left,2
+M081,Former,Unknown,2023-01-01,2023-02-01,2,Stopped,Left,1
+M082,Former,19+,2023-01-01,2023-03-01,3,Stopped,Left,3
+M083,Former,19+,2023-01-01,2023-03-01,3,Stopped,Left,1
+M084,Former,19+,2023-02-01,2023-06-01,5,Stopped,Left,1
+M085,Former,16-18,2023-01-01,2023-06-01,5,Stopped,,3
+M086,Former,19+,2023-01-01,2023-07-01,7,Stopped,,1
+M087,Former,13-15,2023-01-01,2023-07-01,7,Stopped,,1
+M088,Former,13-15,2023-01-01,2023-07-01,7,Stopped,,1
+M089,Former,10-12,2023-01-01,2023-06-01,6,Stopped,,1
+M090,Former,Unknown,2023-08-01,2023-09-01,2,Stopped,,
+M091,Former,10-12,2023-01-01,2023-09-01,9,Stopped,,1
+M092,Former,13-15,2023-01-01,2023-09-01,9,Stopped,,1
+M093,Former,16-18,2023-10-01,2023-12-01,3,Stopped,Quit,1
+M094,Former,16-18,2023-04-01,2023-12-01,9,Stopped,,1
+M095,Former,Unknown,2023-01-01,2023-10-01,10,Stopped,Quit,1
+M096,Former,Unknown,2023-09-01,2023-12-01,4,Stopped,Quit,2
+M097,Former,13-15,2023-10-01,2024-04-01,7,Stopped,,2
+M098,Former,10-12,2023-08-01,2024-04-01,9,Stopped,,2
+M099,Former,16-18,2023-07-01,2024-02-01,8,Stopped,,1
+M100,Former,13-15,2023-01-01,2024-03-01,15,Stopped,Quit,1
+M101,Former,19+,2023-10-01,2024-05-01,8,Stopped,,4
+M102,Former,16-18,2023-09-01,2024-06-01,10,Stopped,,2
+M103,Former,19+,2023-01-01,2024-03-01,14,Stopped,,2
+M104,Former,10-12,,,0,Never paid,,2
+M105,Former,13-15,2024-05-01,2024-06-01,2,Stopped,,1
+M106,Former,10-12,2023-09-01,2024-10-01,14,Stopped,Left,1
+M107,Former,10-12,2023-01-01,2024-09-01,21,Stopped,Left,1
+M108,Former,10-12,2023-08-01,2024-10-01,15,Stopped,Left,1
+M109,Former,13-15,2023-07-01,2024-09-01,15,Stopped,Left,1
+M110,Former,13-15,2023-01-01,2024-07-01,17,Stopped,Left,1
+M111,Former,13-15,2023-10-01,2024-10-01,13,Stopped,Left,1
+M112,Former,13-15,2023-01-01,2024-08-01,20,Stopped,Left,1
+M113,Former,10-12,2024-05-01,2024-09-01,5,Stopped,Left,1
+M114,Former,16-18,2023-09-01,2024-06-01,10,Stopped,Left,1
+M115,Former,19+,2023-08-01,2024-07-01,11,Stopped,Left,1
+M116,Former,19+,2023-05-01,2024-05-01,12,Stopped,,2
+M117,Former,19+,2023-09-01,2024-07-01,11,Stopped,Left,1
+M118,Former,16-18,2023-11-01,2024-07-01,9,Stopped,,1
+M119,Former,13-15,2024-06-01,2024-11-01,6,Stopped,,1
+M120,Former,16-18,2023-07-01,2024-08-01,14,Stopped,,1
+M121,Former,16-18,2023-09-01,2024-12-01,16,Stopped,,2
+M122,Former,10-12,2023-08-01,2024-11-01,16,Stopped,,1
+M123,Former,10-12,2023-08-01,2024-10-01,15,Stopped,,1
+M124,Former,10-12,2023-02-01,2024-10-01,21,Stopped,,1
+M125,Former,10-12,2023-09-01,2025-01-01,17,Stopped,,1
+M126,Former,13-15,2024-01-01,2024-06-01,6,Stopped,,2
+M127,Former,13-15,2024-11-01,2025-01-01,3,Stopped,,1
+M128,Former,16-18,2024-01-01,2024-12-01,12,Stopped,,2
+M129,Former,Unknown,2024-11-01,2025-03-01,5,Stopped,,1
+M130,Former,16-18,2024-07-01,2024-12-01,6,Stopped,,1
+M131,Former,10-12,,,0,Never paid,,1
+M132,Former,16-18,2023-10-01,2025-03-01,17,Stopped,,1
+M133,Former,16-18,2023-11-01,2025-03-01,17,Stopped,,1
+M134,Former,10-12,2023-01-01,2025-03-01,25,Stopped,,1
+M135,Former,13-15,2023-01-01,2025-01-01,25,Stopped,,1
+M136,Former,16-18,2023-01-01,2026-03-01,31,Stopped,,1
+M137,Former,10-12,2025-04-01,2025-06-01,3,Stopped,,1
+M138,Former,16-18,2023-10-01,2025-04-01,15,Stopped,,1
+M139,Former,16-18,2024-11-01,2025-09-01,11,Stopped,,1
+M140,Former,16-18,2023-09-01,2025-09-01,25,Stopped,,1
+M141,Former,Unknown,2024-11-01,2025-10-01,12,Stopped,,1
+M142,Former,16-18,2023-01-01,2025-09-01,30,Stopped,,1
+M143,Former,16-18,2023-01-01,2025-06-01,30,Stopped,,1
+M144,Former,Unknown,2025-02-01,2025-10-01,9,Stopped,,1
+M145,Former,13-15,2023-01-01,2025-12-01,33,Stopped,,1
+M146,Former,Unknown,2025-07-01,2025-12-01,6,Stopped,,1
+M147,Former,16-18,2023-10-01,2025-12-01,27,Stopped,,1
+M148,Former,10-12,2025-11-01,2025-12-01,2,Stopped,,1
+M149,Former,10-12,2025-11-01,2026-02-01,4,Stopped,,1
+M150,Former,13-15,2024-01-01,2026-01-01,17,Stopped,,1
+M151,Former,10-12,2026-01-01,2026-01-01,1,Stopped,,1
+M152,Former,13-15,2025-12-01,2026-01-01,2,Stopped,,1
+M153,Former,10-12,2026-01-01,2026-01-01,1,Stopped,,1
+M154,Former,Under 10,2025-11-01,2026-05-01,7,Stopped,,2
+M155,Former,10-12,2025-11-01,2026-05-01,7,Stopped,,2
+M156,Former,Unknown,2025-01-01,2026-04-01,16,Stopped,,4
+M157,Former,16-18,2023-10-01,2026-04-01,31,Stopped,,4
+M158,Former,16-18,2023-07-01,2026-03-01,29,Stopped,,2
+M159,Former,16-18,2023-07-01,2026-03-01,29,Stopped,,2
+M160,Former,13-15,2023-01-01,2026-03-01,37,Stopped,,1
+M161,Former,13-15,2023-10-01,2026-07-01,34,Stopped,,4

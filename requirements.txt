@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy
+matplotlib>=3.7
+scipy
+nbformat
+nbconvert
+ipykernel
+openpyxl          # only for scripts/make_anonymised_data.py (needs the private source files)
+playwright        # only for tests/check_dashboard.py (then: playwright install chromium)
